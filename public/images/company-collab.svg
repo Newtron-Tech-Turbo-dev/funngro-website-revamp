@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img" aria-labelledby="cc-title cc-desc">
+  <title id="cc-title">How brands and Teenlancers connect on Funngro</title>
+  <desc id="cc-desc">A brand brief travels to three Teenlancer actions — promote, create and refer — and comes back as verified proof through Funngro.</desc>
+
+  <defs>
+    <linearGradient id="cc-bg" x1="0" y1="0" x2="640" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fcf5" />
+      <stop offset="1" stop-color="#edf7f0" />
+    </linearGradient>
+    <pattern id="cc-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#0b1f17" opacity="0.1" />
+    </pattern>
+    <filter id="cc-shadow" x="-25%" y="-25%" width="150%" height="165%">
+      <feDropShadow dx="0" dy="10" stdDeviation="11" flood-color="#0b1f17" flood-opacity="0.11" />
+    </filter>
+    <marker id="cc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M1 1.5 L9 5 L1 8.5 Z" fill="#2ea25d" />
+    </marker>
+  </defs>
+
+  <!-- Backdrop -->
+  <rect width="640" height="520" rx="32" fill="url(#cc-bg)" />
+  <circle cx="606" cy="40" r="132" fill="#e8f9bd" opacity="0.78" />
+  <circle cx="28" cy="506" r="110" fill="#dcf4e6" opacity="0.9" />
+  <rect x="398" y="26" width="208" height="128" fill="url(#cc-dots)" opacity="0.75" />
+  <rect x="36" y="420" width="160" height="88" fill="url(#cc-dots)" opacity="0.55" />
+
+  <!-- Decorative sparkles -->
+  <path d="M0 -9 C1.6 -2.8 2.8 -1.6 9 0 C2.8 1.6 1.6 2.8 0 9 C-1.6 2.8 -2.8 1.6 -9 0 C-2.8 -1.6 -1.6 -2.8 0 -9 Z" transform="translate(318 58) scale(0.95)" fill="#a5d63b" />
+  <path d="M0 -9 C1.6 -2.8 2.8 -1.6 9 0 C2.8 1.6 1.6 2.8 0 9 C-1.6 2.8 -2.8 1.6 -9 0 C-2.8 -1.6 -1.6 -2.8 0 -9 Z" transform="translate(572 462) scale(0.8)" fill="#ffb8ad" />
+  <circle cx="58" cy="464" r="7" fill="#c0ec55" />
+  <circle cx="308" cy="480" r="5" fill="#ffc9a3" />
+
+  <!-- Loop label -->
+  <rect x="28" y="28" width="176" height="34" rx="17" fill="#ffffff" stroke="#dce9e0" />
+  <circle cx="50" cy="45" r="4.5" fill="#196b3d" />
+  <text x="62" y="49" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.4" fill="#196b3d">THE FUNNGRO LOOP</text>
+
+  <!-- Teenlancer avatars -->
+  <g>
+    <g transform="translate(436 46)">
+      <circle r="22" fill="#d4f57f" stroke="#ffffff" stroke-width="3" />
+      <circle cy="-5" r="5" fill="#0b1f17" opacity="0.86" />
+      <path d="M-9.5 11 C-9.5 4 -5 1.5 0 1.5 C5 1.5 9.5 4 9.5 11 Z" fill="#0b1f17" opacity="0.86" />
+    </g>
+    <g transform="translate(462 46)">
+      <circle r="22" fill="#ffc9a3" stroke="#ffffff" stroke-width="3" />
+      <circle cy="-5" r="5" fill="#0b1f17" opacity="0.86" />
+      <path d="M-9.5 11 C-9.5 4 -5 1.5 0 1.5 C5 1.5 9.5 4 9.5 11 Z" fill="#0b1f17" opacity="0.86" />
+    </g>
+    <g transform="translate(488 46)">
+      <circle r="22" fill="#b7d8ff" stroke="#ffffff" stroke-width="3" />
+      <circle cy="-5" r="5" fill="#0b1f17" opacity="0.86" />
+      <path d="M-9.5 11 C-9.5 4 -5 1.5 0 1.5 C5 1.5 9.5 4 9.5 11 Z" fill="#0b1f17" opacity="0.86" />
+    </g>
+    <text x="520" y="50" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#51645a">Teenlancers</text>
+  </g>
+
+  <!-- Brand brief card -->
+  <g filter="url(#cc-shadow)">
+    <rect x="28" y="112" width="220" height="284" rx="26" fill="#ffffff" stroke="#e2ede5" />
+  </g>
+  <text x="50" y="143" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="1.6" fill="#196b3d">BRAND BRIEF</text>
+  <circle cx="210" cy="146" r="21" fill="#e8f9bd" />
+  <g transform="translate(210 146) scale(0.76) translate(-12 -12)" fill="none" stroke="#0b1f17" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m3 11 18-5v12L3 14v-3z" />
+    <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+  </g>
+  <text x="50" y="188" font-family="'Bricolage Grotesque','DM Sans','Segoe UI',Arial,sans-serif" font-size="24" font-weight="700" fill="#0b1f17">Launch a</text>
+  <text x="50" y="216" font-family="'Bricolage Grotesque','DM Sans','Segoe UI',Arial,sans-serif" font-size="24" font-weight="700" fill="#0b1f17">new product</text>
+  <text x="50" y="236" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#51645a">Goal: trial + honest buzz</text>
+  <rect x="50" y="252" width="150" height="8" rx="4" fill="#e6efe9" />
+  <rect x="50" y="268" width="104" height="8" rx="4" fill="#e6efe9" />
+  <rect x="50" y="290" width="86" height="28" rx="14" fill="#d4f57f" />
+  <text x="93" y="308" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0b1f17">Sampling</text>
+  <rect x="144" y="290" width="62" height="28" rx="14" fill="#ffe9d9" />
+  <text x="175" y="308" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0b1f17">Reels</text>
+  <rect x="50" y="334" width="176" height="42" rx="12" fill="#f5faf6" stroke="#bfe9d0" stroke-width="1.6" stroke-dasharray="5 5" />
+  <text x="138" y="360" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="11.5" font-weight="600" fill="#51645a">Proof: photo + link</text>
+
+  <!-- Connector: brief to actions -->
+  <path d="M252 176 C294 176 308 112 350 112" fill="none" stroke="#2ea25d" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="6 7" marker-end="url(#cc-arrow)" />
+  <text x="302" y="132" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#2e8b57">the brief</text>
+
+  <!-- Action tiles -->
+  <g filter="url(#cc-shadow)">
+    <rect x="356" y="74" width="256" height="76" rx="22" fill="#ffffff" stroke="#e2ede5" />
+    <rect x="356" y="166" width="256" height="76" rx="22" fill="#ffffff" stroke="#e2ede5" />
+    <rect x="356" y="258" width="256" height="76" rx="22" fill="#ffffff" stroke="#e2ede5" />
+  </g>
+
+  <circle cx="394" cy="112" r="22" fill="#d4f57f" />
+  <g transform="translate(394 112) scale(0.72) translate(-12 -12)" fill="none" stroke="#0b1f17" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m3 11 18-5v12L3 14v-3z" />
+    <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+  </g>
+  <text x="428" y="108" font-family="'Bricolage Grotesque','DM Sans','Segoe UI',Arial,sans-serif" font-size="16.5" font-weight="700" fill="#0b1f17">Promote</text>
+  <text x="428" y="128" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#51645a">Share the launch</text>
+
+  <circle cx="394" cy="204" r="22" fill="#ffe9d9" />
+  <g transform="translate(394 204) scale(0.72) translate(-12 -12)" fill="none" stroke="#0b1f17" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z" />
+    <path d="m6.2 5.3 3.1 3.9" />
+    <path d="m12.4 3.4 3.1 4" />
+    <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z" />
+  </g>
+  <text x="428" y="200" font-family="'Bricolage Grotesque','DM Sans','Segoe UI',Arial,sans-serif" font-size="16.5" font-weight="700" fill="#0b1f17">Create</text>
+  <text x="428" y="220" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#51645a">Post a reel for a brand</text>
+
+  <circle cx="394" cy="296" r="22" fill="#cfe5ff" />
+  <g transform="translate(394 296) scale(0.72) translate(-12 -12)" fill="none" stroke="#0b1f17" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="18" cy="5" r="3" />
+    <circle cx="6" cy="12" r="3" />
+    <circle cx="18" cy="19" r="3" />
+    <path d="m8.59 13.51 6.83 3.98" />
+    <path d="m15.41 6.51-6.82 3.94" />
+  </g>
+  <text x="428" y="292" font-family="'Bricolage Grotesque','DM Sans','Segoe UI',Arial,sans-serif" font-size="16.5" font-weight="700" fill="#0b1f17">Refer</text>
+  <text x="428" y="312" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="11.5" fill="#51645a">Bring a friend along</text>
+
+  <!-- Connector: actions to verification -->
+  <path d="M484 340 L484 370" fill="none" stroke="#2ea25d" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="5 6" marker-end="url(#cc-arrow)" />
+
+  <!-- Verified pill -->
+  <g filter="url(#cc-shadow)">
+    <rect x="356" y="378" width="256" height="58" rx="29" fill="#0b1f17" />
+  </g>
+  <circle cx="388" cy="407" r="13" fill="#d4f57f" />
+  <path d="M382.5 407.2 L386.6 411.2 L394 403.4" fill="none" stroke="#0b1f17" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="410" y="403" font-family="'Bricolage Grotesque','DM Sans','Segoe UI',Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Verified proof</text>
+  <text x="410" y="420" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="10.5" fill="#b9d2c3">reviewed before payout</text>
+
+  <!-- Connector: verification back to brand -->
+  <path d="M354 410 C314 434 272 426 252 396" fill="none" stroke="#2ea25d" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="6 7" marker-end="url(#cc-arrow)" />
+  <text x="304" y="452" text-anchor="middle" font-family="'DM Sans','Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#2e8b57">verified proof</text>
+</svg>

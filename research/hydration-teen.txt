@@ -1,0 +1,54 @@
+--- console.info ---
+%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+
+--- pageerror ---
+Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <App>
+      <MotionConfig reducedMotion="user">
+        <a>
+        <ScrollManager>
+        <Seo>
+        <Routes>
+          <RenderedRoute match={{params:{}, ...}} routeContext={{outlet:null, ...}}>
+            <TeenPage>
+              <div className="flex min-h...">
+                <Navbar nav={{links:[...], ...}} variant="teen">
+                  <header className="sticky top...">
+                    <div className="container-...">
+                      <Logo>
+                      <nav aria-label="Primary" className="hidden ite...">
+                        <a
++                         href="#why-funngro"
+-                         href="#what-is-funngro"
+                          className="rounded-full px-3 py-2 text-[0.85rem] font-semibold tracking-[-0.005em] text-ink-..."
+                        >
++                         Why Funngro
+-                         What is Funngro?
+                        ...
+                        ...
+                      ...
+                  ...
+                ...
+
+    at throwOnHydrationMismatch (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:4147:51)
+    at prepareToHydrateHostInstance (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:4200:18)
+    at completeWork (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:7613:46)
+    at runWithFiberInDEV (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:1968:66)
+    at completeUnitOfWork (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:10234:15)
+    at performUnitOfWork (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:10170:23)
+    at workLoopSync (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:10064:37)
+    at renderRootSync (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:10048:6)
+    at performWorkOnRoot (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:9698:181)
+    at performWorkOnRootViaSchedulerTask (http://127.0.0.1:4173/assets/index-CfBxBuf5.js:10851:4)

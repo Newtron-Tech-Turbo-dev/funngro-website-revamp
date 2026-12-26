@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+.env
+.env.local
+.env.*.local
+test-results
+playwright-report
+blob-report
+*.log
+research/chrome-profile*
+research/assets/app.*
+
+.vercel

@@ -1,0 +1,48 @@
+{
+  "name": "funngro-revamp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A production-ready, SEO-first two-page redesign concept for Funngro (Company and Teen pages).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:client && npm run build:ssr && node scripts/prerender.mjs",
+    "build:client": "vite build",
+    "build:ssr": "vite build --ssr src/entry-server.jsx --outDir dist-ssr",
+    "preview": "vite preview --port 4173",
+    "test:e2e": "playwright test",
+    "test:seo": "node scripts/verify-dist.mjs",
+    "check": "npm run build && npm run test:seo && npm run test:e2e",
+    "assets:og": "node scripts/generate-og.mjs"
+  },
+  "keywords": [
+    "funngro",
+    "react",
+    "vite",
+    "tailwindcss",
+    "framer-motion",
+    "seo",
+    "teenlancer"
+  ],
+  "author": "Funngro Website Revamp",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
+  }
+}
